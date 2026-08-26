@@ -19,7 +19,7 @@ function organizationData() {
     name: BRAND,
     alternateName: "Lex Investa",
     url: "https://lexinvesta.es",
-    logo: "https://lexinvesta.es/favicon.svg",
+    logo: "https://lexinvesta.es/favicon.ico",
     description:
       "Intermediación y resolución de conflictos financieros. Negociación de deudas, Ley de Segunda Oportunidad y reclamaciones financieras en Madrid.",
     founder: {
@@ -50,7 +50,7 @@ function organizationData() {
       "Ley de Segunda Oportunidad",
       "Reclamaciones financieras",
       "Intermediación con acreedores",
-      "Diagnóstico financiero estratégico presencial",
+      "Diagnóstico Presencial",
     ],
     priceRange: "€€",
     openingHoursSpecification: [
@@ -113,7 +113,7 @@ export function ServiceJsonLd() {
       "@type": "Offer",
       price: "125.00",
       priceCurrency: "EUR",
-      availability: "https://schema.org/PreOrder",
+      availability: "https://schema.org/OutOfStock",
       url: "https://lexinvesta.es/#diagnostic",
     },
   };
