@@ -18,10 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: number;
   }> = [
     { path: "", changeFrequency: "weekly", priority: 1 },
-    { path: "/legal/legal-notice", changeFrequency: "yearly", priority: 0.3 },
-    { path: "/legal/privacy", changeFrequency: "yearly", priority: 0.3 },
-    { path: "/legal/cookies", changeFrequency: "yearly", priority: 0.3 },
-    { path: "/legal/diagnostic-terms", changeFrequency: "yearly", priority: 0.5 },
   ];
 
   return routes.flatMap((route) =>
