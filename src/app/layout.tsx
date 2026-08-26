@@ -50,11 +50,20 @@ export async function generateMetadata(): Promise<Metadata> {
       siteName: t("siteName"),
       title: t("ogTitle"),
       description: t("ogDescription"),
+      images: [
+        {
+          url: "/og-image.png",
+          width: 1200,
+          height: 630,
+          alt: "LexInvesta — Intermediación financiera en Madrid",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: t("ogTitle"),
       description: t("ogDescription"),
+      images: ["/og-image.png"],
     },
     robots: {
       index: true,

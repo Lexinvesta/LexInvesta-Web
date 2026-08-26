@@ -31,9 +31,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: route.changeFrequency,
       priority: route.priority,
       alternates: {
-        languages: Object.fromEntries(
-          routing.locales.map((l) => [l, localizedPath(l, route.path)])
-        ),
+        languages: {
+          ...Object.fromEntries(
+            routing.locales.map((l) => [l, localizedPath(l, route.path)]),
+          ),
+          "x-default": localizedPath(routing.defaultLocale, route.path),
+        },
       },
     }))
   );
