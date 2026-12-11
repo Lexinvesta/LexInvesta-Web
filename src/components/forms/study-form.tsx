@@ -241,6 +241,17 @@ export function StudyForm() {
         />
       </Field>
 
+      <Field label={t("discountCode")}>
+        <Input
+          type="text"
+          maxLength={40}
+          autoComplete="off"
+          autoCapitalize="characters"
+          spellCheck={false}
+          {...register("discountCode")}
+        />
+      </Field>
+
       <div className="flex items-start gap-3 pt-2">
         <Checkbox
           id="consent"

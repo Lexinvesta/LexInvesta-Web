@@ -12,6 +12,7 @@ const studySchema = z.object({
   debtType: z.string().min(1),
   situation: z.string().min(1),
   message: z.string().max(2000).optional().or(z.literal("")),
+  discountCode: z.string().trim().max(40).optional().or(z.literal("")),
   gdprConsent: z.literal(true),
   turnstileToken: z.string().min(1),
 });

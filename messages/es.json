@@ -239,6 +239,7 @@
       "other": "Otra situación"
     },
     "message": "Cuéntanos algo más (opcional)",
+    "discountCode": "Código de descuento (si tienes)",
     "gdprConsent": "Acepto la política de privacidad y el tratamiento de mis datos para gestionar mi solicitud.",
     "privacyPolicy": "política de privacidad",
     "submit": "Solicitar estudio gratuito",

@@ -23,6 +23,7 @@ export const studySchema = z.object({
     .string()
     .min(1, { message: "validation.required" }),
   message: z.string().max(2000).optional().or(z.literal("")),
+  discountCode: z.string().trim().max(40).optional().or(z.literal("")),
   gdprConsent: z.boolean().refine((v) => v === true, {
     message: "validation.required",
   }),
@@ -42,6 +43,7 @@ export const studyDefaultValues: StudyFormValues = {
   debtType: "",
   situation: "",
   message: "",
+  discountCode: "",
   gdprConsent: false,
   turnstileToken: "",
 };
