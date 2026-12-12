@@ -9,6 +9,7 @@ export interface StudyLead {
   debtType: string;
   situation: string;
   message?: string;
+  discountCode?: string;
 }
 
 let cachedResend: Resend | null = null;
@@ -65,6 +66,7 @@ function buildHtml(data: StudyLead): string {
     ["Situación actual", labelFor(data.situation, SITUATION_LABELS)],
   ];
   if (data.message) rows.push(["Mensaje", data.message]);
+  if (data.discountCode) rows.push(["Código de descuento", data.discountCode]);
 
   const rowsHtml = rows
     .map(
@@ -129,6 +131,7 @@ function buildText(data: StudyLead): string {
     `Situación actual: ${labelFor(data.situation, SITUATION_LABELS)}`,
   ];
   if (data.message) lines.push(`Mensaje: ${data.message}`);
+  if (data.discountCode) lines.push(`Código de descuento: ${data.discountCode}`);
   lines.push(``);
   lines.push(`Recibido: ${new Date().toISOString()}`);
   return lines.join("\n");
