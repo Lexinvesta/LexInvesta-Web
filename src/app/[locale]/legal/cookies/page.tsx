@@ -32,10 +32,10 @@ export default async function CookiesPage() {
       <p className="text-muted mt-3"><strong className="text-cream">Titular:</strong> Daniel Rodríguez Sánchez-Galarraga</p>
       <p className="text-muted mt-3"><strong className="text-cream">Domicilio profesional:</strong> Calle Santa Hortensia 22, Local B, 28002 Madrid (España)</p>
       <p className="text-muted mt-3"><strong className="text-cream">Correo electrónico:</strong> <a className="text-gold underline" href="mailto:info@lexinvesta.es">info@lexinvesta.es</a></p>
-      <p className="text-muted mt-3"><strong className="text-cream">Sitio web:</strong> <strong className="text-cream">www.lexinvesta.es</strong></p>
+      <p className="text-muted mt-3"><strong className="text-cream">Sitio web:</strong> <strong className="text-cream">lexinvesta.es</strong></p>
 
       <h2 className="text-xl font-semibold text-cream mt-10">3. Tipos de cookies utilizadas</h2>
-      <p className="text-muted mt-3">En el sitio web <strong className="text-cream">www.lexinvesta.es</strong> podrán utilizarse las siguientes categorías de cookies:</p>
+      <p className="text-muted mt-3">En el sitio web <strong className="text-cream">lexinvesta.es</strong> podrán utilizarse las siguientes categorías de cookies:</p>
 
       <h3 className="text-base font-semibold text-cream mt-6">Cookies técnicas o necesarias</h3>
       <p className="text-muted mt-3">Son imprescindibles para el funcionamiento del sitio web y permiten, entre otras funciones:</p>
@@ -71,7 +71,7 @@ export default async function CookiesPage() {
       <p className="text-muted mt-3">Cada uno de estos proveedores tratará la información conforme a sus propias políticas de privacidad y cookies.</p>
 
       <h2 className="text-xl font-semibold text-cream mt-10">5. Gestión del consentimiento</h2>
-      <p className="text-muted mt-3">Al acceder por primera vez a <strong className="text-cream">www.lexinvesta.es</strong>, el usuario podrá:</p>
+      <p className="text-muted mt-3">Al acceder por primera vez a <strong className="text-cream">lexinvesta.es</strong>, el usuario podrá:</p>
       <ul className="list-disc pl-6 text-muted mt-2 space-y-1">
         <li>Aceptar todas las cookies.</li>
         <li>Rechazar las cookies no necesarias.</li>
@@ -99,7 +99,7 @@ export default async function CookiesPage() {
 
       <h2 className="text-xl font-semibold text-cream mt-10">8. Actualización de la Política de Cookies</h2>
       <p className="text-muted mt-3">LexInvesta podrá modificar la presente Política de Cookies cuando resulte necesario para adaptarla a cambios legislativos, técnicos o derivados de la incorporación de nuevos servicios o tecnologías.</p>
-      <p className="text-muted mt-3">La versión vigente será siempre la publicada en <strong className="text-cream">www.lexinvesta.es</strong>.</p>
+      <p className="text-muted mt-3">La versión vigente será siempre la publicada en <strong className="text-cream">lexinvesta.es</strong>.</p>
 
       <h2 className="text-xl font-semibold text-cream mt-10">9. Contacto</h2>
       <p className="text-muted mt-3">Para cualquier consulta relacionada con la presente Política de Cookies puede contactar con:</p>

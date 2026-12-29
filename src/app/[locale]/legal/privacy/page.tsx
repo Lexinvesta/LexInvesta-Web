@@ -21,7 +21,7 @@ export default async function PrivacyPage() {
 
       <h2 className="text-xl font-semibold text-cream mt-10">1. Responsable del tratamiento</h2>
       <p className="text-muted mt-3">
-        En cumplimiento del Reglamento (UE) 2016/679 (Reglamento General de Protección de Datos – RGPD) y de la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), se informa a los usuarios de que los datos personales facilitados a través del sitio web <strong className="text-cream">www.lexinvesta.es</strong> serán tratados por:
+        En cumplimiento del Reglamento (UE) 2016/679 (Reglamento General de Protección de Datos – RGPD) y de la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), se informa a los usuarios de que los datos personales facilitados a través del sitio web <strong className="text-cream">lexinvesta.es</strong> serán tratados por:
       </p>
       <p className="text-muted mt-3">
         <strong className="text-cream">Responsable:</strong> Daniel Rodríguez Sánchez-Galarraga (Titular de la marca comercial LexInvesta)
@@ -139,7 +139,7 @@ export default async function PrivacyPage() {
 
       <h2 className="text-xl font-semibold text-cream mt-10">11. Modificaciones de la Política de Privacidad</h2>
       <p className="text-muted mt-3">LexInvesta podrá modificar la presente Política de Privacidad cuando resulte necesario para adaptarla a cambios legislativos, criterios de las autoridades de control o modificaciones en la prestación de los servicios.</p>
-      <p className="text-muted mt-3">La versión vigente será siempre la publicada en el sitio web <strong className="text-cream">www.lexinvesta.es</strong>.</p>
+      <p className="text-muted mt-3">La versión vigente será siempre la publicada en el sitio web <strong className="text-cream">lexinvesta.es</strong>.</p>
     </article>
   );
 }
