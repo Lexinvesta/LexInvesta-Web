@@ -21,17 +21,17 @@ export default async function LegalNoticePage() {
 
       <h2 className="text-xl font-semibold text-cream mt-10">1. Información general</h2>
       <p className="text-muted mt-3">
-        En cumplimiento de lo dispuesto en la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa a los usuarios del sitio web <strong className="text-cream">www.lexinvesta.es</strong> de los siguientes datos identificativos:
+        En cumplimiento de lo dispuesto en la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa a los usuarios del sitio web <strong className="text-cream">lexinvesta.es</strong> de los siguientes datos identificativos:
       </p>
       <p className="text-muted mt-3"><strong className="text-cream">Titular del sitio web:</strong> Daniel Rodríguez Sánchez-Galarraga</p>
       <p className="text-muted mt-3"><strong className="text-cream">Marca comercial:</strong> LexInvesta</p>
       <p className="text-muted mt-3"><strong className="text-cream">Domicilio profesional:</strong> Calle Santa Hortensia 22, Local B, 28002 Madrid (España)</p>
       <p className="text-muted mt-3"><strong className="text-cream">Correo electrónico:</strong> <a className="text-gold underline" href="mailto:info@lexinvesta.es">info@lexinvesta.es</a></p>
-      <p className="text-muted mt-3"><strong className="text-cream">Sitio web:</strong> <strong className="text-cream">www.lexinvesta.es</strong></p>
+      <p className="text-muted mt-3"><strong className="text-cream">Sitio web:</strong> <strong className="text-cream">lexinvesta.es</strong></p>
 
       <h2 className="text-xl font-semibold text-cream mt-10">2. Objeto</h2>
       <p className="text-muted mt-3">
-        El presente Aviso Legal regula el acceso, navegación y utilización del sitio web <strong className="text-cream">www.lexinvesta.es</strong>, así como las responsabilidades derivadas de la utilización de sus contenidos y servicios.
+        El presente Aviso Legal regula el acceso, navegación y utilización del sitio web <strong className="text-cream">lexinvesta.es</strong>, así como las responsabilidades derivadas de la utilización de sus contenidos y servicios.
       </p>
       <p className="text-muted mt-3">El acceso a este sitio web implica la aceptación plena de las condiciones contenidas en el presente Aviso Legal.</p>
 

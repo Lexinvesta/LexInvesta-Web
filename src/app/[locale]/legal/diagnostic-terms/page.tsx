@@ -26,7 +26,7 @@ export default async function DiagnosticTermsPage() {
       <p className="text-muted mt-3">El diagnóstico tiene carácter profesional y personalizado, y no supone por sí mismo la contratación de ningún servicio posterior.</p>
 
       <h2 className="text-xl font-semibold text-cream mt-10">2. Reserva de la cita</h2>
-      <p className="text-muted mt-3">La reserva de la cita se realizará a través de la página web <strong className="text-cream">www.lexinvesta.es</strong>.</p>
+      <p className="text-muted mt-3">La reserva de la cita se realizará a través de la página web <strong className="text-cream">lexinvesta.es</strong>.</p>
       <p className="text-muted mt-3">La cita únicamente quedará confirmada una vez realizado el pago correspondiente y recibida la confirmación por parte de LexInvesta.</p>
 
       <h2 className="text-xl font-semibold text-cream mt-10">3. Precio</h2>
@@ -67,7 +67,7 @@ export default async function DiagnosticTermsPage() {
       <p className="text-muted mt-3">Las cancelaciones comunicadas con menos de 24 horas de antelación, así como la no asistencia del cliente sin previo aviso, darán lugar a la pérdida del importe abonado, salvo causa de fuerza mayor debidamente acreditada y aceptada por LexInvesta.</p>
 
       <h2 className="text-xl font-semibold text-cream mt-10">10. Confidencialidad</h2>
-      <p className="text-muted mt-3">Toda la información y documentación facilitada por el cliente será tratada con absoluta confidencialidad, conforme a la normativa vigente en materia de protección de datos personales y a la Política de Privacidad publicada en <strong className="text-cream">www.lexinvesta.es</strong>.</p>
+      <p className="text-muted mt-3">Toda la información y documentación facilitada por el cliente será tratada con absoluta confidencialidad, conforme a la normativa vigente en materia de protección de datos personales y a la Política de Privacidad publicada en <strong className="text-cream">lexinvesta.es</strong>.</p>
 
       <h2 className="text-xl font-semibold text-cream mt-10">11. Responsabilidad</h2>
       <p className="text-muted mt-3">El diagnóstico constituye un servicio de análisis y valoración profesional basado en la información proporcionada por el cliente.</p>
