@@ -61,7 +61,10 @@ function organizationData() {
         closes: "19:00",
       },
     ],
-    sameAs: [],
+    sameAs: [
+      "https://www.instagram.com/lexinvesta.es",
+      "https://www.facebook.com/lexinvesta.es",
+    ],
   };
 }
 

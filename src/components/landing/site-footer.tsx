@@ -1,6 +1,11 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { Phone, Mail, MessageCircle, MapPin } from "lucide-react";
+import { Phone, Mail, MessageCircle, MapPin, Instagram, Facebook } from "lucide-react";
+
+const SOCIAL_LINKS = [
+  { key: "instagram", href: "https://www.instagram.com/lexinvesta.es", Icon: Instagram },
+  { key: "facebook", href: "https://www.facebook.com/lexinvesta.es", Icon: Facebook },
+] as const;
 
 export function SiteFooter() {
   const t = useTranslations("footer");
@@ -94,6 +99,21 @@ export function SiteFooter() {
                   info@lexinvesta.es
                 </a>
               </li>
+            </ul>
+            <ul className="mt-6 flex items-center gap-3" aria-label={t("social")}>
+              {SOCIAL_LINKS.map(({ key, href, Icon }) => (
+                <li key={key}>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={t(key)}
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-muted transition-colors hover:border-gold hover:text-gold"
+                  >
+                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
